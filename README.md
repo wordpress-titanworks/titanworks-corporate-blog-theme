@@ -4,6 +4,20 @@ A fast, accessible, subject-neutral **classic WordPress theme** for corporate bl
 
 > **Latest Release (`v0.2.0`):** Complete WordPress template hierarchy, expanded Customizer options (sticky header, surface tones, typography scale, card styles, topic strip, 3rd homepage section), `screenshot.png`, RTL support, WCAG 2.2 AA polish, and **0 `REQUIRED` errors** in WordPress Theme Check.
 
+## Screenshots
+
+| Homepage (Desktop) | Sticky Header & Framed Cards |
+| --- | --- |
+| ![Homepage desktop](./screenshots/home-desktop.png) | ![Scrolled sticky header and framed editorial cards](./screenshots/home-scrolled-desktop.png) |
+
+| Single Article | Author Archive |
+| --- | --- |
+| ![Single article view](./screenshots/single-desktop.png) | ![Author archive with avatar and bio](./screenshots/author-desktop.png) |
+
+| Multi-Column Footer | Mobile (`390 px`) |
+| --- | --- |
+| ![Footer with navigation, sections, and nofollow credit](./screenshots/footer-desktop.png) | ![Mobile homepage layout](./screenshots/home-mobile.png) |
+
 ## Key Features
 
 - **Complete Classic WordPress Hierarchy:** Fixed, art-directed PHP templates for `front-page.php`, `home.php`, `single.php`, `page.php`, **Full Width** and **Landing (No Title)** page templates, `category.php`, `tag.php`, `author.php`, `date.php`, `search.php`, `404.php`, and `attachment.php`.
