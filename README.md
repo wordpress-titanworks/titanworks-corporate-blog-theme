@@ -1,17 +1,22 @@
-# TitanWorks Corporate Blog Theme
+# TitanWorks Corporate Blog Theme — Classic WordPress Theme for Corporate Blogs & News
 
-A fast, accessible, subject-neutral **classic WordPress theme** for corporate blogs, digital newsrooms, and editorial publications. Built with clean PHP templates, `theme.json` v3 design tokens, and native WordPress Customizer controls—with zero page-builder bloat and zero external font requests.
+A fast, accessible, subject-neutral **classic WordPress theme** for corporate blogs, digital newsrooms, and editorial publications. Built with complete PHP templates, `theme.json` v3 design tokens, and rich native WordPress Customizer controls—with zero page-builder bloat, zero tracking scripts, and zero external font requests.
 
-> **Current Status (`v0.1.0`):** Initial public prototype release featuring the homepage, category/archive layout, and single article experience. Additional templates and full readiness checks are in active development.
+> **Latest Release (`v0.2.0`):** Complete WordPress template hierarchy, expanded Customizer options (sticky header, surface tones, typography scale, card styles, topic strip, 3rd homepage section), `screenshot.png`, RTL support, WCAG 2.2 AA polish, and **0 `REQUIRED` errors** in WordPress Theme Check.
 
-## Why TitanWorks Corporate Blog Theme?
+## Key Features
 
-- **Classic WordPress Architecture:** Fixed, art-directed PHP templates paired with `theme.json` v3 for consistent typography, spacing, and color tokens between the front end and the WordPress block editor.
-- **Native Customizer Controls:** Configure site branding, accent color, homepage sections, and optional reading features in **Appearance → Customize** with live preview.
-- **SEO-Ready Semantic Structure:** Clean heading hierarchy, visible author bylines and published/updated `<time>` elements, and native WordPress archive/post URLs—built to pair cleanly with **Rank Math Free** without emitting duplicate metadata or schema.
-- **Accessibility First:** Keyboard-operable navigation, accessible search overlay, visible focus states, and a manually controlled lead carousel (no forced autoplay).
-- **Self-Hosted Typography & Lean Assets:** All fonts are bundled locally for privacy and fast rendering—no third-party Google Fonts or external tracking scripts.
-- **Translation Ready:** Uses standard WordPress i18n (`titanworks-corporate-blog-theme` text domain) so all theme-owned visitor strings can be translated or customized.
+- **Complete Classic WordPress Hierarchy:** Fixed, art-directed PHP templates for `front-page.php`, `home.php`, `single.php`, `page.php`, **Full Width** and **Landing (No Title)** page templates, `category.php`, `tag.php`, `author.php`, `date.php`, `search.php`, `404.php`, and `attachment.php`.
+- **Rich Native Customizer Controls:** Configure every layout and editorial detail in **Appearance → Customize → Editorial theme settings**:
+  - **Header & layout:** sticky navigation bar, accent hairline, header date/tagline toggles, container width (`1200`/`1320`/`1440 px`).
+  - **Colors & surface:** WCAG contrast-checked accent color + dark background tone presets (`Obsidian`, `Charcoal`, `Midnight`).
+  - **Typography:** base body size (`15`/`16`/`17 px`) and display headline weight (`600`/`700`).
+  - **Homepage sections:** lead carousel toggle & slide count (`2`–`4`), **Explore sections** category strip, latest grid count (`4`/`6`/`8`), sidebar toggle, and up to 3 category sections.
+  - **Articles & cards:** card framing styles (`Minimal`, `Framed`, `Elevated`), excerpt/reading-time/updated-date/share-bar/prev-next/related/author-bio/TOC toggles, and optional `titanworks.dev` footer credit (`rel="nofollow"`).
+- **SEO-Ready Semantic Structure:** Clean heading order, visible author avatars/bylines and published/updated `<time>` elements, `nofollow` footer credit option, and native WordPress URLs—built to pair cleanly with **Rank Math Free** without duplicate metadata or schema.
+- **Accessibility & RTL Ready:** Keyboard-operable navigation, search `<dialog>`, manually controlled lead carousel with `01 / 04` counter, skip link, in-content link underlines, long-word wrapping, and automatic RTL stylesheet loading (`build/index-rtl.css`). Passed axe-core (`wcag2a`/`2aa`/`21a`/`21aa`/`22aa`) with zero violations across verified desktop and mobile templates.
+- **Self-Hosted Typography & Lean Assets:** Bundled OFL-licensed `Barlow` and `Figtree` WOFF2 fonts with Latin & Latin-Extended subsets—no Google Fonts or external CDN requests (`index.css` ~29.6 KiB, `index.js` ~3.0 KiB).
+- **Translation Ready:** Full gettext support (`titanworks-corporate-blog-theme` text domain) with generated POT file.
 
 ## Requirements & Compatibility
 
@@ -19,21 +24,22 @@ A fast, accessible, subject-neutral **classic WordPress theme** for corporate bl
 | --- | --- |
 | **WordPress** | 6.8 minimum (tested on 7.2) |
 | **PHP** | 8.3 minimum (tested on 8.6) |
+| **Theme Check** | 0 `REQUIRED` errors (`theme-check` 20260901) |
 | **License** | GPL-2.0-or-later |
 
 ## Quick Installation
 
 Download a ready-to-install WordPress theme ZIP directly from this repository—no build step required:
 
-1. Download the latest `titanworks-corporate-blog-theme-<version>.zip` from **[GitHub Releases](https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases)** or the [`releases/`](./releases) directory (e.g., [`releases/0.1.0/titanworks-corporate-blog-theme-0.1.0.zip`](./releases/0.1.0/titanworks-corporate-blog-theme-0.1.0.zip)).
+1. Download [`releases/0.2.0/titanworks-corporate-blog-theme-0.2.0.zip`](./releases/0.2.0/titanworks-corporate-blog-theme-0.2.0.zip) or grab it from **[GitHub Releases](https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases)**.
 2. In your WordPress Admin, navigate to **Appearance → Themes → Add New → Upload Theme**.
 3. Select the ZIP file, click **Install Now**, and click **Activate**.
-4. Open **Appearance → Customize** to set your logo, accent color, menus, and homepage sections.
+4. Open **Appearance → Customize → Editorial theme settings** to configure your sticky header, accent color, surface tone, menus, and homepage sections.
 
 ### Install via WP-CLI
 
 ```sh
-wp theme install https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases/download/v0.1.0/titanworks-corporate-blog-theme-0.1.0.zip --activate
+wp theme install https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases/download/v0.2.0/titanworks-corporate-blog-theme-0.2.0.zip --activate
 ```
 
 ## Documentation & Changelog
