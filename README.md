@@ -2,6 +2,7 @@
 
 A fast, accessible, subject-neutral **classic WordPress theme** for corporate blogs, digital newsrooms, and editorial publications. Built with complete PHP templates, `theme.json` v3 design tokens, and rich native WordPress Customizer controls—with zero page-builder bloat, zero tracking scripts, and zero external font requests.
 
+> **Live Demo:** [corporate-blog.titanworks.dev](https://corporate-blog.titanworks.dev)  
 > **Latest Release (`v0.2.2`):** Newest-first lead carousel with default-on autoplay & animated progress loader track, Customizer source/category/speed controls, empty-grid fallback for small sites, **100/100/100** Lighthouse Performance/Accessibility/Best Practices (mobile & desktop), LiteSpeed Cache ready, and **0 `REQUIRED` errors** in WordPress Theme Check.
 
 ## Screenshots
