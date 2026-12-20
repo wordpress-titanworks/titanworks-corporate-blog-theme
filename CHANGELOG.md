@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## [0.2.1] - 2026-12-20
+
+- Fixed lead carousel ordering so newest articles always display first (`orderby => date`, `order => DESC`).
+- Added lead carousel autoplay (on by default, toggleable in Customizer), an animated `3px` amber progress loader track along the bottom edge of the slider, an accessible Pause/Play button, hover/focus pause, and `prefers-reduced-motion` handling.
+- Added Customizer controls under **Homepage sections** for carousel source (`Sticky posts`, `Latest posts`, or `Specific category`), carousel category, slide count (`2`–`6`), autoplay speed (`4`–`10` seconds), and **Latest stories** category filter.
+- Performance optimizations: removed the empty header-only `style.css` HTTP request, added `defer` loading strategy on `build/index.js`, preloaded critical self-hosted WOFF2 fonts (`Figtree` variable & `Barlow` 700), and restricted eager/`fetchpriority="high"` image loading to the first carousel slide only.
+- Verified Lighthouse **100 Performance / 100 Accessibility / 100 Best Practices** (mobile `LCP 1.8s`, `CLS 0`; desktop `LCP 0.5s`, `CLS 0`, `TBT 0ms`) with LiteSpeed Cache `7.9.5` active locally.
+
 ## [0.2.0] - 2026-12-19
 
 - Completed the WordPress template hierarchy with `page.php`, `page-templates/full-width.php`, `page-templates/landing.php`, `author.php`, `tag.php`, `date.php`, `search.php`, `404.php`, and `attachment.php`.
