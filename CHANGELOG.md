@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## [0.2.2] - 2026-12-20
+
+- Fixed empty **Latest stories** section on small sites (1–4 published posts) where excluding carousel post IDs left zero results; now falls back automatically to displaying the latest published posts.
+
 ## [0.2.1] - 2026-12-20
 
 - Fixed lead carousel ordering so newest articles always display first (`orderby => date`, `order => DESC`).
