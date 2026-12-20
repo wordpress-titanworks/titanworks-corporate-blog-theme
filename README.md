@@ -3,7 +3,7 @@
 A fast, accessible, subject-neutral **classic WordPress theme** for corporate blogs, digital newsrooms, and editorial publications. Built with complete PHP templates, `theme.json` v3 design tokens, and rich native WordPress Customizer controls—with zero page-builder bloat, zero tracking scripts, and zero external font requests.
 
 > **Live Demo:** [corporate-blog.titanworks.dev](https://corporate-blog.titanworks.dev)  
-> **Latest Release (`v0.2.2`):** Newest-first lead carousel with default-on autoplay & animated progress loader track, Customizer source/category/speed controls, empty-grid fallback for small sites, **100/100/100** Lighthouse Performance/Accessibility/Best Practices (mobile & desktop), LiteSpeed Cache ready, and **0 `REQUIRED` errors** in WordPress Theme Check.
+> **Latest Release (`v0.2.3`):** WordPress.org compliance & Theme Unit Test verified (**0 `REQUIRED` errors** in Theme Check, **0 axe-core WCAG 2.2 AA violations** and **0 overflows** across desktop & mobile edge cases), default-off lead carousel autoplay with optional Customizer toggle & progress track, uncropped `1200×900` `screenshot.png`, hardened `.distignore`, and **100/100/100** Lighthouse Performance/Accessibility/Best Practices.
 
 ## Screenshots
 
@@ -46,7 +46,7 @@ A fast, accessible, subject-neutral **classic WordPress theme** for corporate bl
 
 Download a ready-to-install WordPress theme ZIP directly from this repository—no build step required:
 
-1. Download [`releases/0.2.2/titanworks-corporate-blog-theme-0.2.2.zip`](./releases/0.2.2/titanworks-corporate-blog-theme-0.2.2.zip) or grab it from **[GitHub Releases](https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases)**.
+1. Download [`releases/0.2.3/titanworks-corporate-blog-theme-0.2.3.zip`](./releases/0.2.3/titanworks-corporate-blog-theme-0.2.3.zip) or grab it from **[GitHub Releases](https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases)**.
 2. In your WordPress Admin, navigate to **Appearance → Themes → Add New → Upload Theme**.
 3. Select the ZIP file, click **Install Now**, and click **Activate**.
 4. Open **Appearance → Customize → Editorial theme settings** to configure your sticky header, accent color, surface tone, menus, and homepage sections.
@@ -54,7 +54,7 @@ Download a ready-to-install WordPress theme ZIP directly from this repository—
 ### Install via WP-CLI
 
 ```sh
-wp theme install https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases/download/v0.2.2/titanworks-corporate-blog-theme-0.2.2.zip --activate
+wp theme install https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases/download/v0.2.3/titanworks-corporate-blog-theme-0.2.3.zip --activate
 ```
 
 ## Documentation & Changelog

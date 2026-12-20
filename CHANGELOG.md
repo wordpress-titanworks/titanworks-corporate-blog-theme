@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## [0.2.3] - 2026-12-20
+
+- WordPress.org Theme Directory compliance & Theme Unit Test pass:
+  - Footer credit link now matches the theme `Theme URI` declared in `style.css`.
+  - Homepage lead carousel renders `<h1>` only on slide 1 (`<h2>` on subsequent slides) for strictly one `<h1>` per page.
+  - Added `(No title)` fallback helper (`titanworks_get_story_title()`) for untitled posts and guarded empty author links on imported posts with orphaned author IDs.
+  - Fixed translator comment formatting in `comments.php` and re-captured an uncropped `1200×900` `screenshot.png`.
+- Theme Unit Test layout & WCAG 2.2 AA fixes:
+  - Eliminated all desktop (`1440×900`) and mobile (`390×844`) horizontal overflows across `.article-content`, `.article-pagination`, `.comment-list .children`, images, and `<pre>` blocks.
+  - Resolved all axe-core violations across 13 Theme Unit Test edge-case templates (`link-in-text-block`, `target-size`, `scrollable-region-focusable`, `link-name`).
+- Defaulted lead carousel autoplay to off (toggleable in Customizer) and removed the optional `accessibility-ready` tag while preserving full accessibility compliance.
+- Security & packaging hardening: excluded `.env` / `.env.*` files and internal `docs/EDITOR-GUIDE.md` via `.distignore`.
+- Verified **0 `REQUIRED` errors** and 0 real warnings in WordPress `theme-check` on the clean unpacked ZIP.
+
 ## [0.2.2] - 2026-12-20
 
 - Fixed empty **Latest stories** section on small sites (1–4 published posts) where excluding carousel post IDs left zero results; now falls back automatically to displaying the latest published posts.
