@@ -3,7 +3,7 @@
 A fast, accessible, subject-neutral **classic WordPress theme** for corporate blogs, digital newsrooms, and editorial publications. Built with complete PHP templates, `theme.json` v3 design tokens, and rich native WordPress Customizer controls—with zero page-builder bloat, zero tracking scripts, and zero external font requests.
 
 > **Live Demo:** [corporate-blog.titanworks.dev](https://corporate-blog.titanworks.dev)  
-> **Latest Release (`v0.2.3`):** WordPress.org compliance & Theme Unit Test verified (**0 `REQUIRED` errors** in Theme Check, **0 axe-core WCAG 2.2 AA violations** and **0 overflows** across desktop & mobile edge cases), default-off lead carousel autoplay with optional Customizer toggle & progress track, uncropped `1200×900` `screenshot.png`, hardened `.distignore`, and **100/100/100** Lighthouse Performance/Accessibility/Best Practices.
+> **Latest Release (`v0.2.4`):** Fixed multi-level dropdown navigation, `wp_page_menu` fallback rendering (WordPress Playground & Theme Unit Test ready), scrollable mobile menu drawer, and `sticky_or_latest` hero carousel backfill. Built on `v0.2.3` WordPress.org compliance (**0 `REQUIRED` errors** in Theme Check, **0 axe-core WCAG 2.2 AA violations** and **0 overflows** across desktop & mobile edge cases), default-off lead carousel autoplay, and **100/100/100** Lighthouse Performance/Accessibility/Best Practices.
 
 ## Screenshots
 
@@ -31,7 +31,7 @@ A fast, accessible, subject-neutral **classic WordPress theme** for corporate bl
 - **SEO-Ready Semantic Structure:** Clean heading order, visible author avatars/bylines and published/updated `<time>` elements, `nofollow` footer credit option, and native WordPress URLs—built to pair cleanly with **Rank Math Free** without duplicate metadata or schema.
 - **Accessibility & RTL Ready:** Keyboard-operable navigation, search `<dialog>`, manually controlled lead carousel with `01 / 04` counter, skip link, in-content link underlines, long-word wrapping, and automatic RTL stylesheet loading (`build/index-rtl.css`). Passed axe-core (`wcag2a`/`2aa`/`21a`/`21aa`/`22aa`) with zero violations across verified desktop and mobile templates.
 - **Self-Hosted Typography & Lean Assets:** Bundled OFL-licensed `Barlow` and `Figtree` WOFF2 fonts with Latin & Latin-Extended subsets—no Google Fonts or external CDN requests (`index.css` ~29.6 KiB, `index.js` ~3.0 KiB).
-- **Translation Ready:** Full gettext support (`titanworks-corporate-blog-theme` text domain) with generated POT file.
+- **Translation Ready:** Full gettext support (`titanworks-corporate-blog` text domain) with generated POT file.
 
 ## Requirements & Compatibility
 
@@ -46,7 +46,7 @@ A fast, accessible, subject-neutral **classic WordPress theme** for corporate bl
 
 Download a ready-to-install WordPress theme ZIP directly from this repository—no build step required:
 
-1. Download [`releases/0.2.3/titanworks-corporate-blog-theme-0.2.3.zip`](./releases/0.2.3/titanworks-corporate-blog-theme-0.2.3.zip) or grab it from **[GitHub Releases](https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases)**.
+1. Download [`releases/0.2.4/titanworks-corporate-blog-0.2.4.zip`](./releases/0.2.4/titanworks-corporate-blog-0.2.4.zip) or grab it from **[GitHub Releases](https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases)**.
 2. In your WordPress Admin, navigate to **Appearance → Themes → Add New → Upload Theme**.
 3. Select the ZIP file, click **Install Now**, and click **Activate**.
 4. Open **Appearance → Customize → Editorial theme settings** to configure your sticky header, accent color, surface tone, menus, and homepage sections.
@@ -54,7 +54,7 @@ Download a ready-to-install WordPress theme ZIP directly from this repository—
 ### Install via WP-CLI
 
 ```sh
-wp theme install https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases/download/v0.2.3/titanworks-corporate-blog-theme-0.2.3.zip --activate
+wp theme install https://github.com/wordpress-titanworks/titanworks-corporate-blog-theme/releases/download/v0.2.4/titanworks-corporate-blog-0.2.4.zip --activate
 ```
 
 ## Documentation & Changelog

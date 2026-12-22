@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.2.4] - 2026-12-22
+
+- Fixed primary navigation layout when no custom menu is assigned (e.g., WordPress Playground and fresh Theme Unit Test installs):
+  - Added `titanworks_primary_menu_fallback()` outputting a bare `<ul class="primary-menu">` without `wp_page_menu()`'s extra `<div>` wrapper.
+  - Styled both `.primary-navigation > ul` and `.primary-navigation > div > ul` defensively with `flex-wrap: wrap` and clean list resets.
+- Added accessible multi-level dropdown and flyout navigation (`.sub-menu` and `.children`):
+  - Progressive-enhancement `.submenu-toggle` buttons with `aria-expanded`, `aria-controls`, screen-reader labels, Escape/focusout/outside-click dismissal, and automatic right-edge alignment flipping.
+  - Non-color-only current-page indicator (`aria-current="page"` underline).
+  - Scrollable mobile drawer with collapsible nested items and fluid `.site-title` sizing to prevent narrow-viewport overflow on long site names.
+- Limited footer navigation `depth` to `1` so nested items stay clean in the footer column.
+- Backfilled homepage lead carousel `sticky_or_latest` mode with the latest published posts when fewer sticky posts exist than the configured slide count.
+
 ## [0.2.3] - 2026-12-20
 
 - WordPress.org Theme Directory compliance & Theme Unit Test pass:
