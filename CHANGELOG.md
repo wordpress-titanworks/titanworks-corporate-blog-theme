@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.2.5] - 2027-01-01
+
+- Limited the automatic page menu (used when no menu is assigned) to six top-level pages and their subpages, so it can no longer grow into a tall header. Assigned menus are unaffected.
+- Fixed static front pages: when Settings → Reading selects a page, that page and its page template are now shown instead of the curated stories homepage.
+- Fixed homepage pagination: `/page/2/` and later now list every story instead of repeating the homepage, and *Latest stories* links to the full list.
+- Fixed the article contents list exposing headings of password-protected posts, and listing headings from other pages of paginated posts.
+- Fixed theme styles leaking into the block editor interface outside the content canvas.
+- Fixed the mobile menu and comment form being unreachable when JavaScript is unavailable.
+- Fixed horizontal scrolling on phones when an archive has many pages.
+- Fixed the header date linking to a 404 in months without posts; it is now plain text and follows the site date format.
+- Fixed literal HTML tags in story card titles, missing headings on untitled posts, byline alignment, and mobile sticky header and menu position with the admin bar.
+
 ## [0.2.4] - 2026-12-22
 
 - Fixed primary navigation layout when no custom menu is assigned (e.g., WordPress Playground and fresh Theme Unit Test installs):
